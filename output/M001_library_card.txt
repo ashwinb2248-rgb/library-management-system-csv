@@ -1,0 +1,21 @@
+
+========================================
+           MEMBER LIBRARY CARD
+========================================
+Member ID           : M001
+Member Name         : Aarav Sharma
+
+ACTIVITY                   COUNT
+----------------------------------------
+Books borrowed                36
+Books returned                34
+Currently holding              2
+Late returns                  12
+Currently overdue              0
+----------------------------------------
+Total fines         : Rs. 222
+Favourite category  : Computer Science
+Standing            : Good Standing
+========================================
+Note: This is an automatically generated
+library activity report.

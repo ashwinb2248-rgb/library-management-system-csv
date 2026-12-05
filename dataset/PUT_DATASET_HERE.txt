@@ -1,0 +1,1 @@
+books.csv and transactions.csv go in this folder. Run generate_sample_data.py to recreate the sample versions.

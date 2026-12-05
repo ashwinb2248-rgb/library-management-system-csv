@@ -1,0 +1,25 @@
+member_id,member_name,books_borrowed,books_returned,currently_holding,late_returns,currently_overdue,total_fines,favourite_category,standing
+M001,Aarav Sharma,36,34,2,12,0,222,Computer Science,Good Standing
+M004,Ananya Verma,28,27,1,4,0,80,Programming,Good Standing
+M002,Diya Singh,26,25,1,10,1,158,Fiction,Has Overdue Books
+M003,Rohan Khanna,24,23,1,3,0,44,Programming,Good Standing
+M008,Meera Mehta,9,8,1,1,0,20,Fiction,Good Standing
+M015,Rahul Yadav,9,8,1,4,1,98,Programming,Has Overdue Books
+M013,Aditya Gupta,9,9,0,1,0,12,Self Help,Good Standing
+M011,Karan Khanna,9,9,0,1,0,28,Computer Science,Good Standing
+M024,Ananya Mehta,9,9,0,1,0,20,Biography,Good Standing
+M022,Diya Joshi,8,8,0,4,0,80,Computer Science,Good Standing
+M007,Vihaan Yadav,8,8,0,1,0,26,Programming,Good Standing
+M023,Rohan Yadav,8,7,1,0,1,14,Programming,Has Overdue Books
+M014,Neha Joshi,8,8,0,1,0,16,Computer Science,Good Standing
+M006,Isha Joshi,7,7,0,1,0,2,Fiction,Good Standing
+M009,Arjun Sharma,7,7,0,2,0,48,Fiction,Good Standing
+M005,Kabir Gupta,6,6,0,1,0,8,Fiction,Good Standing
+M019,Manav Khanna,6,6,0,3,0,34,Computer Science,Good Standing
+M021,Aarav Gupta,6,6,0,1,0,10,Computer Science,Good Standing
+M017,Yash Sharma,6,6,0,3,0,32,Biography,Good Standing
+M016,Sneha Mehta,5,5,0,1,0,14,Classic,Good Standing
+M018,Tanvi Singh,5,5,0,2,0,34,Self Help,Good Standing
+M010,Saanvi Singh,4,4,0,1,0,20,Classic,Good Standing
+M020,Riya Verma,4,4,0,0,0,0,Classic,Good Standing
+M012,Priya Verma,2,2,0,2,0,36,Computer Science,Good Standing
